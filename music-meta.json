@@ -1,0 +1,20 @@
+{
+  "title": "The King Walked By",
+  "description": "A cinematic indie folk anthem about spotting King Charles III on a London street.",
+  "tags": {
+    "genre": "cinematic indie folk",
+    "tempo": "84 BPM",
+    "key": "A minor",
+    "vocals": "weathered male baritone, double-tracked harmonies"
+  },
+  "interpretation": {
+    "mood": "cinematic",
+    "palette": {
+      "bg": "#0c0c0c",
+      "glow": "#c41e3a55",
+      "accent": "#c9a96e",
+      "accent_soft": "#a08851"
+    },
+    "accent_symbol": "♔"
+  }
+}
